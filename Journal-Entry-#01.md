@@ -1,12 +1,21 @@
 # Flappy Bird Game Development
 * I have installed all the necessary software
-* Started Following Along in the Video
-* Created Assets on MS Paint
+* Started Following Along in the GMT Video
+* Created Assets using MS Paint
 ### Bird:
 <img width="100" height="100" alt="BERDLY" src="https://github.com/user-attachments/assets/2d8d3791-511b-4e9f-8fff-7857b1154641" />
 
 ### Pipe:
-<img width="100" height="100" alt="pencilPipe" src="https://github.com/user-attachments/assets/d834eb43-f273-46f7-8201-a9e388ed872c" />
+<img width="100" height="98" alt="pencilPipe" src="https://github.com/user-attachments/assets/31445f6b-fab9-4bad-b4f0-ec77d34e8027" />
+
+* Added Bird 2D Sprite
+* Added 2D Physics & a 2D Collider
+* Created a script and started to write code
+* Got an error when running the code, 
+  * "InvalidOperationException: You are trying to read Input using the UnityEngine.Input class, but you have switched active Input handling to Input System package in Player Settings"
+  * After a quick google search, I found out that the system unity uses for input had changed since the video had released, but could be reverted through project settings.
+  * I then reverted the input code, and will revisit the new input system at a later date.
+* I took a break and stopped here.
 
 # Textbook Notes - Level 1 & 2
 ## Level 1 - Welcome, N00bs!
