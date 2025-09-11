@@ -1,7 +1,12 @@
 # Flappy Bird Game Development
 * I have installed all the necessary software
 * Started Following Along in the Video
-* Currently Creating the Bird and Pipe Assets on MS Paint
+* Created Assets on MS Paint
+### Bird:
+<img width="100" height="100" alt="BERDLY" src="https://github.com/user-attachments/assets/2d8d3791-511b-4e9f-8fff-7857b1154641" />
+
+### Pipe:
+<img width="100" height="100" alt="pencilPipe" src="https://github.com/user-attachments/assets/d834eb43-f273-46f7-8201-a9e388ed872c" />
 
 # Textbook Notes - Level 1 & 2
 ## Level 1 - Welcome, N00bs!
