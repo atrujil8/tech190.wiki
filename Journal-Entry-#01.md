@@ -13,8 +13,11 @@
 * Created a script and started to write code
 * Got an error when running the code, 
   * "InvalidOperationException: You are trying to read Input using the UnityEngine.Input class, but you have switched active Input handling to Input System package in Player Settings"
-  * After a quick google search, I found out that the system unity uses for input had changed since the video had released, but could be reverted through project settings.
+  * After a quick google search, I found out that the system unity uses for input had changed since the video had released, but could be reverted through project settings. 
   * I then reverted the input system to the old one, and will revisit the new input system at a later date.
+  * A comment on the YouTube Video Explains it Better:
+<img width="949" height="422" alt="image" src="https://github.com/user-attachments/assets/87e9086e-547d-4c70-816c-d4b2e099833e" />
+
 * I added the jumping mechanic
 * I stopped there, completing the "step 2" part of the video.
 
