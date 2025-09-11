@@ -6,8 +6,16 @@ Building on top of Journal Entry #01,
   * Applied PencilPipe Asset, and adjusted the sizing of the asset & hitbox
 * Duplicated TopPipe
 * Added Script to Parent Pipe
+* Added Code to Script
   * Pipes were moving too fast, which was fixed with adding `* Time.deltatime`
-*
+* Added Pipe Object as a Prefab
+* Deleted original pipe object
+* Created new game object Pipe Spawner
+* Added Script to Pipe Spawner
+* Added Code to the Script
+  * Function to spawn the pipes
+  * Timer for the intervals in between pipes
+* Added Code to destroy pipes when they went off screen
 
 # Idea Brainstorming for Final
 * Balatro inspired game
