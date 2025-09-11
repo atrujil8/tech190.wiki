@@ -15,7 +15,8 @@
   * "InvalidOperationException: You are trying to read Input using the UnityEngine.Input class, but you have switched active Input handling to Input System package in Player Settings"
   * After a quick google search, I found out that the system unity uses for input had changed since the video had released, but could be reverted through project settings.
   * I then reverted the input system to the old one, and will revisit the new input system at a later date.
-* I took a break and stopped here.
+* I added the jumping mechanic
+* I stopped there, completing the "step 2" part of the video.
 
 # Textbook Notes - Level 1 & 2
 ## Level 1 - Welcome, N00bs!
