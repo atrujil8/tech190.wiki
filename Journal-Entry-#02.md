@@ -17,6 +17,17 @@ Building on top of Journal Entry #01,
   * Timer for the intervals in between pipes
 * Added Code to destroy pipes when they went off screen
 
+* Added UI
+  * Score
+* Added Logic Manager
+  * Add Score
+* Added Middle Game Object to Pipe, for the collider to add points when hit
+* Added Misc. Future Proofing Code
+* Added Tags & Layers
+* Added Game over screen & death logic
+* Added extra logic from bonus stuff in video
+* Added exit function
+
 # Idea Brainstorming for Final
 * Balatro inspired game
   * Checkers
