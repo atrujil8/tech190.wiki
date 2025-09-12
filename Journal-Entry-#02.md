@@ -26,7 +26,6 @@ Building on top of Journal Entry #01,
 * Added Tags & Layers
 * Added Game over screen & death logic
 * Added extra logic from bonus stuff in video
-* Added exit function
 
 # Idea Brainstorming for Final
 * Balatro inspired game
