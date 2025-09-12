@@ -1,11 +1,11 @@
 # 9/11 Class Notes
-*** How to Make a Backup
+### How to Make a Backup
 * Go to Unity Hub
 * Click the 3 dots on next to the project name
 * Click "Show in Explorer"
 * Compress the entire folder as a ZIP file
 * Upload to OneDrive
-*** Misc. Notes
+### Misc. Notes
 * Unity Documentation is good for solving issues
 * LTS stands for Long Term Support
 
