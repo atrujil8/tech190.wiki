@@ -7,3 +7,7 @@
   * Theme: Taking Time to Enjoy the Little Things
 
 # Design Document
+
+
+## Credits
+* Textbook - Level Up! 2nd Edition by Scott Rogers
