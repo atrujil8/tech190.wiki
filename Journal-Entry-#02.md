@@ -37,6 +37,9 @@ Building on top of Journal Entry #01,
 * Added Tags & Layers
 * Added Game over screen & death logic
 * Added extra logic from bonus stuff in video
+* Finished, Explanation in this video:
+
+https://github.com/user-attachments/assets/de2bcfa8-15f3-4951-9675-f79e471e5f3a
 
 # Idea Brainstorming for Final
 * Balatro inspired game
@@ -53,9 +56,7 @@ Building on top of Journal Entry #01,
 * Trash/Recycling Game (Gachiakuta Inspired)
 * Exploration Game, Cozy Game, Fantasy (Frieren Inspired)
 * Apothecary Diaries Themed Mario Game (Maomaio & Princess Averagetoadstool lol)
-
+* Kingdom Hearts remake (kh1 probably)
 
 # Textbook Notes
-## Level 3
-
-## Bonus Level 1
+## Level 3 (I got lazy so I'm just uploading pictures lol)
