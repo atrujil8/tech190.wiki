@@ -61,6 +61,6 @@ https://github.com/user-attachments/assets/de2bcfa8-15f3-4951-9675-f79e471e5f3a
 * Kingdom Hearts Remake (KH1 Probably)
 
 # Textbook Notes
-## Level 3 (I got lazy so I'm just uploading pictures lol)
+## Level 3 - Writing the Story (I got lazy so I'm just uploading pictures lol)
 ![1000002457](https://github.com/user-attachments/assets/cb00666a-36e0-4468-b77c-f3019cd8e974)
 ![1000002458](https://github.com/user-attachments/assets/ad31ef14-8346-48b6-8888-21f638c16471)
