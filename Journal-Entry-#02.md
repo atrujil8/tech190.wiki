@@ -54,9 +54,11 @@ https://github.com/user-attachments/assets/de2bcfa8-15f3-4951-9675-f79e471e5f3a
   * Tarot
 * Apothecary Simulator (I would like to learn more about apothecaries)
 * Trash/Recycling Game (Gachiakuta Inspired)
+  * Theme: Everything has value, even trash
 * Exploration Game, Cozy Game, Fantasy (Frieren Inspired)
+  * Theme: Taking Time to Enjoy the Little Things
 * Apothecary Diaries Themed Mario Game (Maomaio & Princess Averagetoadstool lol)
-* Kingdom Hearts remake (kh1 probably)
+* Kingdom Hearts Remake (KH1 Probably)
 
 # Textbook Notes
 ## Level 3 (I got lazy so I'm just uploading pictures lol)
