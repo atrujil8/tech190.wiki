@@ -49,7 +49,6 @@ https://github.com/user-attachments/assets/de2bcfa8-15f3-4951-9675-f79e471e5f3a
   * Battleship
   * Othello
   * TCG
-  * Risk
   * Tarot
 * Apothecary Simulator (I would like to learn more about apothecaries)
 * Trash/Recycling Game (Gachiakuta Inspired)
