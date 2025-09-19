@@ -48,7 +48,6 @@ https://github.com/user-attachments/assets/de2bcfa8-15f3-4951-9675-f79e471e5f3a
   * Risk
   * Battleship
   * Othello
-  * Battleship
   * TCG
   * Risk
   * Tarot
