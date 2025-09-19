@@ -1,5 +1,5 @@
 # Final Project
-### Current Ideas:
+## Name: A Very Trashy Game
 * Trash/Recycling Game (Gachiakuta Inspired)
   * Theme: Everything has value, even trash
 
