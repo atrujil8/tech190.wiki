@@ -1,7 +1,8 @@
 # Final Project
 ## Name: [Work in progress]
 * Mechanics: Exploration, Crafting, Cooking
-* Genres: Cozy, Fantasy
+* Game Genres: Cozy, Adventure
+* Story Genres: Fantasy
 * Theme: Taking Time to Enjoy the Little Things
 * Frieren Inspired
 
