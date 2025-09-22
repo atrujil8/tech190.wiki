@@ -1,7 +1,9 @@
 # Final Project
-## Name: A Very Trashy Game
-* Trash/Recycling Game (Gachiakuta Inspired)
-  * Theme: Everything has value, even trash
+## Name: [Work in progress]
+* Mechanics: Exploration, Crafting, Cooking
+* Genres: Cozy, Fantasy
+* Theme: Taking Time to Enjoy the Little Things
+* Frieren Inspired
 
 # Design Document
 
