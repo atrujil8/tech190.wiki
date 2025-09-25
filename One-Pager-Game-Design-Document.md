@@ -10,7 +10,7 @@ ESRB: T
 
 ### Game Summary: 
 
-Play as Moros, who gets Isekai'd to a fantasy world (Isekai = sent to another world). Moros realizes he's in a game, unlike most anime characters who seem to know everything about Isekai stories, but don't connect the dots and break the fourth wall (definitely not a pet peeve). Moros breaks the fourth wall constantly and takes everything unseriously, or at least he does at first...
+Play as Moros, who gets Isekai'd to a fantasy world (Isekai = sent to another world). Moros realizes he's in a game and breaks the fourth wall constantly and takes everything unseriously, or at least he does at first. Moros learns of a demon king that he is supposedly prophesized to defeat, and then he defeats the demon king! Pretty easily in fact... too easy. Turns out, everyone in this world is just weak as heck. So now that you've defeated the demon king, what does Moros do now? You get to choose!
 
 ### Game Outline: 
 
@@ -21,7 +21,7 @@ Explore the vast open world in a... 2D platformer? Those seem contradicting, rig
 * 2D Open World, Possibly the First of Its Kind 
 * Explore the background and foreground of the world 
 * Go at your own pace, speedrun the story or take your time to explore everything there is
-* Play as Moros, who just Isekai'd into a fantasy world and realizes he's in a game
+* Play as Moros, who just Isekai'd into a fantasy world
 * Funny 4 wall breaking interactions between Moros, you, and NPCs
 
 Similar Competitive Products: 
