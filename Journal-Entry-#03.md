@@ -12,6 +12,8 @@
 
 
 # Design Document
+[Microsoft Word Doc](https://montgomerycollege0-my.sharepoint.com/:w:/g/personal/atrujil8_montgomerycollege_edu/Ef_Dmxl1uSRGuW_oU7D41lkBY4KNXVSJDdAOlUBzaAmgkg?e=S5RD3n)
+
 
 # Character Doodles
 These aren't final, nor are they even guaranteed to make it into the game, just little doodles I was drawing while bored that I thought might be cool to include 
