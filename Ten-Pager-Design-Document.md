@@ -1,0 +1,2 @@
+Currently a doc, will convert it to here at some point
+[MS Word Doc](https://montgomerycollege0-my.sharepoint.com/:w:/g/personal/atrujil8_montgomerycollege_edu/EZzU5ZzZAzxMoJH9wPm8a6gBsFvwU9fJL6GotA0DQBvWSg?e=SA0gIC)
