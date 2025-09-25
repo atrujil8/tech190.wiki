@@ -1,4 +1,5 @@
-(game title) concept overview 
+# One Pager GDD
+### "The Game Where You Explore and Stuff" (yes, that's what I'm naming it) Concept Overview 
 
 Platform: Windows PC 
 
@@ -6,36 +7,23 @@ Target Age: Teen to Young Adult
 
 ESRB: T 
 
- 
 
-Game Summary: 
+### Game Summary: 
 
-(story summary) 
+Play as Moros, who gets Isekai'd to a fantasy world (Isekai = sent to another world). Moros realizes he's in a game, unlike most anime characters who seem to know everything about Isekai stories, but don't connect the dots and break the fourth wall (definitely not a pet peeve). Moros breaks the fourth wall constantly and takes everything unseriously, or at least he does at first...
 
- 
+### Game Outline: 
 
-Game Outline: 
+Explore the vast open world in a... 2D platformer? Those seem contradicting, right? Well you'll just have to play to figure out that you can now explore the backgrounds and foregrounds; wait, I just told you what you were supposed to play to figure out... oops
 
-(Gameplay summary) 
 
- 
-
-Unique Selling Points 
-
+### Unique Selling Points:
 * 2D Open World, Possibly the First of Its Kind 
-
 * Explore the background and foreground of the world 
-
-* Go at your own pace 
-
- 
-
-(unique features, gameplay style, game modes, single/multiplayer, tech innovations, cool features. No more than 5-7 bullets) 
-
- 
+* Go at your own pace, speedrun the story or take your time to explore everything there is
+* Play as Moros, who just Isekai'd into a fantasy world and realizes he's in a game
+* Funny 4 wall breaking interactions between Moros, you, and NPCs
 
 Similar Competitive Products: 
 
-Hollow Knight, Stardew Valley,  
-
-(3 well known, recent, and/or successful similar games) 
+_Hollow Knight_, _Stardew Valley_, _OneShot_
