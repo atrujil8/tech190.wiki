@@ -1,4 +1,3 @@
-# One Pager GDD
 ### "The Game Where You Explore and Stuff" (yes, that's what I'm naming it) Concept Overview 
 
 Platform: Windows PC 
